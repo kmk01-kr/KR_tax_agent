@@ -1,0 +1,14 @@
+dependent-check --year 2025 --salary 20000000 --property-base 100000000 || 소득,재산,종합
+dependent-check --year 2025 --salary 20000001 --property-base 100000000 || 소득,재산,종합
+dependent-check --year 2025 --business-income 5000000 --property-base 100000000 || 소득,재산,종합
+dependent-check --year 2025 --business-income 5000001 --property-base 100000000 || 소득,재산,종합
+dependent-check --year 2025 --business-income 1 --registered --property-base 100000000 || 소득,재산,종합
+dependent-check --year 2025 --business-income 100 --housing-rent --property-base 100000000 || 소득,재산,종합
+dependent-check --year 2025 --business-income 5000000 --registered --disabled-or-veteran --property-base 100000000 || 소득,재산,종합
+dependent-check --year 2025 --pension 10000000 --property-base 540000001 || 소득,재산,종합
+dependent-check --year 2025 --pension 10000001 --property-base 540000001 || 소득,재산,종합
+dependent-check --year 2025 --pension 10000001 --property-base 540000000 || 소득,재산,종합
+dependent-check --year 2025 --pension 10000000 --property-base 900000001 || 소득,재산,종합
+dependent-check --year 2025 --financial 10000000 --pension 10000000 --property-base 900000000 || 소득,재산,종합
+dependent-check --year 2025 --relation 형제자매 --property-base 180000001 || 소득,재산,종합
+dependent-check --year 2023 --relation 부모 --pension 15000000 --married --spouse-income 25000000 --property-base 100000000 || 소득,재산,종합,배우자

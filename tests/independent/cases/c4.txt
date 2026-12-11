@@ -1,0 +1,23 @@
+# 지역
+health-insurance --year 2024 --business-income 30000000 || 월
+health-insurance --year 2025 --business-income 30000000 || 월
+health-insurance --year 2023 --business-income 30000000 || 월
+health-insurance --year 2024 --business-income 3360000 || 월
+health-insurance --year 2024 --business-income 3360012 || 월
+health-insurance --year 2024 --business-income 3400000 || 월
+health-insurance --year 2024 --salary 20000000 --pension 10000000 --financial 10000000 || 월,합산,평가
+health-insurance --year 2024 --salary 20000000 --pension 10000000 --financial 10000001 || 월,합산,평가
+health-insurance --year 2024 --business-income 900000000 --property-base 3000000000 || 월,재산
+health-insurance --year 2024 --business-income 30000000 --property-base 100000000 || 재산
+health-insurance --year 2024 --business-income 30000000 --property-base 100005000 || 재산
+health-insurance --year 2024 --business-income 30000000 --property-base 104500000 || 재산
+health-insurance --year 2024 --business-income 30000000 --property-base 104505000 || 재산
+health-insurance --year 2024 --business-income 30000000 --property-base 104510000 || 재산
+health-insurance --year 2025 --business-income 30000000 --property-base 300000000 || 재산
+# 직장
+health-insurance --year 2024 --type 직장 --business-income 20000000 || 월,보수
+health-insurance --year 2024 --type 직장 --business-income 20000001 || 월,보수
+health-insurance --year 2024 --type 직장 --business-income 32000000 || 월,보수,평가
+health-insurance --year 2024 --type 직장 --business-income 20000000 --pension 20000000 || 월,보수,평가
+health-insurance --year 2025 --type 직장 --business-income 32000000 || 월,보수,평가
+health-insurance --year 2024 --type 직장 --business-income 2000000000 || 월

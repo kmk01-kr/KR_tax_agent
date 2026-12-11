@@ -1,0 +1,32 @@
+# 근로소득세액공제 한도 경계 (사업소득 5천만 + 급여)
+income --year 2025 --revenue 50000000 --method 장부 --salary 33000000 || 근로소득세액
+income --year 2025 --revenue 50000000 --method 장부 --salary 33000001 || 근로소득세액
+income --year 2025 --revenue 50000000 --method 장부 --salary 43000001 || 근로소득세액
+income --year 2025 --revenue 50000000 --method 장부 --salary 70000001 || 근로소득세액
+income --year 2025 --revenue 50000000 --method 장부 --salary 70320001 || 근로소득세액
+income --year 2025 --revenue 50000000 --method 장부 --salary 120000001 || 근로소득세액
+income --year 2025 --revenue 50000000 --method 장부 --salary 130000000 || 근로소득세액
+# 130만 경계: 급여만
+income --year 2025 --revenue 0 --method 장부 --salary 30000000 || 근로소득세액,산출
+income --year 2025 --revenue 0 --method 장부 --salary 4000000 || 근로소득,산출,기본공제
+# 연금계좌 4500만 경계
+income --year 2025 --revenue 46500000 --method 장부 --pension-savings 7000000 --irp 4000000 || 연금계좌,과세표준
+income --year 2025 --revenue 45000000 --method 장부 --pension-savings 7000000 --irp 1000000 || 연금계좌
+income --year 2025 --revenue 45000001 --method 장부 --pension-savings 7000000 --irp 1000000 || 연금계좌
+income --year 2025 --revenue 0 --method 장부 --salary 55000000 --irp 9000000 || 연금계좌,종합소득금액
+income --year 2025 --revenue 0 --method 장부 --salary 55000001 --irp 9000000 || 연금계좌,종합소득금액
+income --year 2025 --revenue 0 --method 장부 --salary 57631578 --irp 9000000 || 연금계좌,종합소득금액
+income --year 2025 --revenue 0 --method 장부 --salary 57631580 --irp 9000000 || 연금계좌,종합소득금액
+# 61조
+income --year 2025 --revenue 12000000 --method 장부 --children 2 --pension-savings 6000000 --hometown-donation 100000 --marriage --e-filing || 세액,산출,결정,납부
+income --year 2025 --revenue 12000000 --method 장부 --salary 12000000 --children 2 --irp 3000000 || 세액,산출,결정
+# 기장·성실·혼인·전자신고
+income --year 2025 --revenue 100000000 --method 장부 --expenses 40000000 --double-entry-credit --salary 30000000 || 기장,산출,종합소득금액
+income --year 2025 --revenue 100000000 --method 장부 --expenses 20000000 --double-entry-credit || 기장,산출
+income --year 2023 --revenue 50000000 --method 장부 --marriage --e-filing || 혼인,전자
+income --year 2024 --revenue 50000000 --method 장부 --marriage --e-filing || 혼인,전자
+income --year 2026 --revenue 50000000 --method 장부 --marriage --e-filing || 혼인,전자
+income --year 2027 --revenue 50000000 --method 장부 --marriage --e-filing || 혼인,전자
+income --year 2025 --revenue 50000000 --method 장부 --expenses 49000000 --e-filing --withheld 50000000 || 전자,납부,결정
+income --year 2025 --revenue 900000000 --method 장부 --expenses 800000000 --sincere-cost 3000000 --salary 100000000 || 성실,산출
+income --year 2025 --revenue 900000000 --method 장부 --expenses 899000000 --sincere-cost 3000000 --salary 100000000 || 성실,산출

@@ -1,0 +1,12 @@
+# 여러 컴퓨터(특히 Windows/Mac 혼용) 간 줄바꿈 충돌 방지
+* text=auto eol=lf
+
+# 바이너리 (증빙 원본 등)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.xlsx binary
+*.xls binary
+*.hwp binary
+*.hwpx binary

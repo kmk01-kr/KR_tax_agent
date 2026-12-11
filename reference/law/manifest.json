@@ -1,0 +1,1937 @@
+{
+  "간이과세 배제기준": {
+    "2026-07-01_고시제2026-19호": {
+      "admRulId": "21174",
+      "admRulSeq": "2100000281834",
+      "ancNo": "2026-19",
+      "ancYd": "2026-07-01",
+      "articles": 9,
+      "efYd": "2026-07-01",
+      "fetched": "2026-09-29",
+      "kind": "고시",
+      "sha256": "17f65dd64b4718d0",
+      "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000281834",
+      "via": "api-admrul"
+    }
+  },
+  "간이과세를 적용받을 수 있는 사업 고시": {
+    "2024-08-23_고시제2024-26호": {
+      "admRulId": "80329",
+      "admRulSeq": "2100000246146",
+      "ancNo": "2024-26",
+      "ancYd": "2024-08-23",
+      "articles": 4,
+      "efYd": "2024-08-23",
+      "fetched": "2026-09-29",
+      "kind": "고시",
+      "sha256": "c8f2cc71d127ef34",
+      "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000246146",
+      "via": "api-admrul"
+    }
+  },
+  "간이과세를 적용받을 수 있는 제조업 고시": {
+    "2024-08-23_고시제2024-25호": {
+      "admRulId": "34867",
+      "admRulSeq": "2100000246144",
+      "ancNo": "2024-25",
+      "ancYd": "2024-08-23",
+      "articles": 4,
+      "efYd": "2024-08-23",
+      "fetched": "2026-09-29",
+      "kind": "고시",
+      "sha256": "a32118baae11bdc4",
+      "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000246144",
+      "via": "api-admrul"
+    }
+  },
+  "개별소비세법": {
+    "2023-01-01_제19185호": {
+      "ancNo": "19185",
+      "ancYd": "2022-12-31",
+      "articles": 40,
+      "efYd": "2023-01-01",
+      "fetched": "2026-09-29",
+      "lsId": "001570",
+      "lsiSeq": "247457",
+      "sha256": "5bad871e20337959",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=247457&efYd=20230101",
+      "via": "api"
+    },
+    "2025-04-01_제20606호": {
+      "ancNo": "20606",
+      "ancYd": "2024-12-31",
+      "articles": 40,
+      "efYd": "2025-04-01",
+      "fetched": "2026-09-29",
+      "lsId": "001570",
+      "lsiSeq": "267539",
+      "sha256": "0d165a6a3fd691b2",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=267539&efYd=20250401",
+      "via": "api"
+    },
+    "2026-04-24_제21216호": {
+      "ancNo": "21216",
+      "ancYd": "2025-12-23",
+      "articles": 40,
+      "efYd": "2026-04-24",
+      "fetched": "2026-09-29",
+      "lsId": "001570",
+      "lsiSeq": "280345",
+      "sha256": "66f14d88bce6a049",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280345&efYd=20260424",
+      "via": "api"
+    }
+  },
+  "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률": {
+    "2024-01-01_제19209호": {
+      "ancNo": "19209",
+      "ancYd": "2022-12-31",
+      "articles": 95,
+      "efYd": "2024-01-01",
+      "fetched": "2026-12-04",
+      "lsId": "009589",
+      "lsiSeq": "247481",
+      "sha256": "be579116cb648cae",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=247481&efYd=20240101",
+      "via": "api"
+    },
+    "2026-10-08_제21532호": {
+      "ancNo": "21532",
+      "ancYd": "2026-04-07",
+      "articles": 95,
+      "efYd": "2026-10-08",
+      "fetched": "2026-12-04",
+      "lsId": "009589",
+      "lsiSeq": "285369",
+      "sha256": "ef8d4f8867bb1ca0",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285369&efYd=20261008",
+      "via": "api"
+    }
+  },
+  "고용보험 및 산업재해보상보험의 보험료징수 등에 관한 법률 시행령": {
+    "2025-12-23_제35935호": {
+      "ancNo": "35935",
+      "ancYd": "2025-12-23",
+      "articles": 112,
+      "efYd": "2025-12-23",
+      "fetched": "2026-12-04",
+      "lsId": "009842",
+      "lsiSeq": "280527",
+      "sha256": "52cee47bc0bf4898",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280527&efYd=20251223",
+      "via": "api"
+    }
+  },
+  "고용보험법": {
+    "2026-11-27_제21699호": {
+      "ancNo": "21699",
+      "ancYd": "2026-05-26",
+      "articles": 147,
+      "efYd": "2026-11-27",
+      "fetched": "2026-11-30",
+      "lsId": "001761",
+      "lsiSeq": "286253",
+      "sha256": "9f86fe635621eb4a",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286253&efYd=20261127",
+      "via": "api"
+    }
+  },
+  "고용보험법 시행령": {
+    "2026-09-18_제36588호": {
+      "ancNo": "36588",
+      "ancYd": "2026-08-18",
+      "articles": 208,
+      "efYd": "2026-09-18",
+      "fetched": "2026-11-30",
+      "lsId": "002249",
+      "lsiSeq": "288717",
+      "sha256": "be6f6a0a31e0f5a7",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288717&efYd=20260918",
+      "via": "api"
+    }
+  },
+  "공휴일에 관한 법률": {
+    "2022-01-01_제18291호": {
+      "ancNo": "18291",
+      "ancYd": "2021-07-07",
+      "articles": 4,
+      "efYd": "2022-01-01",
+      "fetched": "2026-09-28",
+      "lsId": "014112",
+      "lsiSeq": "233829",
+      "sha256": "96a05fcd7a88fd39",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=233829&efYd=20220101",
+      "via": "api"
+    }
+  },
+  "관공서의 공휴일에 관한 규정": {
+    "2023-05-04_제33448호": {
+      "ancNo": "33448",
+      "ancYd": "2023-05-04",
+      "articles": 4,
+      "efYd": "2023-05-04",
+      "fetched": "2026-09-28",
+      "lsId": "002404",
+      "lsiSeq": "250657",
+      "sha256": "09a4cf7786e7e56c",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=250657&efYd=20230504",
+      "via": "api"
+    }
+  },
+  "국경일에 관한 법률": {
+    "2014-12-30_제12915호": {
+      "ancNo": "12915",
+      "ancYd": "2014-12-30",
+      "articles": 3,
+      "efYd": "2014-12-30",
+      "fetched": "2026-09-28",
+      "lsId": "001424",
+      "lsiSeq": "165523",
+      "sha256": "cc7e205c4bffc5b4",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=165523&efYd=20141230",
+      "via": "api"
+    }
+  },
+  "국민건강보험법": {
+    "2024-12-27_제19841호": {
+      "ancNo": "19841",
+      "ancYd": "2023-12-26",
+      "articles": 149,
+      "efYd": "2024-12-27",
+      "fetched": "2026-11-27",
+      "lsId": "001971",
+      "lsiSeq": "257207",
+      "sha256": "8dc04a0d65bdc2e1",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257207&efYd=20241227",
+      "via": "api"
+    },
+    "2025-04-23_제20505호": {
+      "ancNo": "20505",
+      "ancYd": "2024-10-22",
+      "articles": 149,
+      "efYd": "2025-04-23",
+      "fetched": "2026-10-06",
+      "lsId": "001971",
+      "lsiSeq": "265877",
+      "sha256": "77dc51ff71256897",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265877&efYd=20250423",
+      "via": "api"
+    },
+    "2026-01-02_제21065호": {
+      "ancNo": "21065",
+      "ancYd": "2025-10-01",
+      "articles": 149,
+      "efYd": "2026-01-02",
+      "fetched": "2026-10-06",
+      "lsId": "001971",
+      "lsiSeq": "276651",
+      "sha256": "083626ca55f341eb",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=276651&efYd=20260102",
+      "via": "api"
+    },
+    "2026-11-27_제21687호": {
+      "ancNo": "21687",
+      "ancYd": "2026-05-26",
+      "articles": 150,
+      "efYd": "2026-11-27",
+      "fetched": "2026-11-28",
+      "lsId": "001971",
+      "lsiSeq": "286213",
+      "sha256": "53141e71acf07b46",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286213&efYd=20261127",
+      "via": "api"
+    }
+  },
+  "국민건강보험법 시행규칙": {
+    "2023-11-20_제00975호": {
+      "ancNo": "00975",
+      "ancYd": "2023-11-14",
+      "articles": 76,
+      "efYd": "2023-11-20",
+      "fetched": "2026-11-27",
+      "lsId": "006696",
+      "lsiSeq": "256117",
+      "sha256": "4e18094f1ddae7d2",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=256117&efYd=20231120",
+      "via": "api"
+    },
+    "2024-10-04_제01061호": {
+      "ancNo": "01061",
+      "ancYd": "2024-10-04",
+      "articles": 77,
+      "efYd": "2024-10-04",
+      "fetched": "2026-11-27",
+      "lsId": "006696",
+      "lsiSeq": "265715",
+      "sha256": "2e5b28183f68b291",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265715&efYd=20241004",
+      "via": "api"
+    },
+    "2025-12-01_제01135호": {
+      "ancNo": "01135",
+      "ancYd": "2025-12-01",
+      "articles": 77,
+      "efYd": "2025-12-01",
+      "fetched": "2026-10-06",
+      "lsId": "006696",
+      "lsiSeq": "280189",
+      "sha256": "b1ebce31c8cf4b57",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280189&efYd=20251201",
+      "via": "api"
+    },
+    "2026-09-28_제01202호": {
+      "ancNo": "01202",
+      "ancYd": "2026-09-28",
+      "articles": 77,
+      "efYd": "2026-09-28",
+      "fetched": "2026-10-06",
+      "lsId": "006696",
+      "lsiSeq": "290599",
+      "sha256": "907ebff3ac8f6a2b",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290599&efYd=20260928",
+      "via": "api"
+    }
+  },
+  "국민건강보험법 시행령": {
+    "2023-12-12_제33913호": {
+      "ancNo": "33913",
+      "ancYd": "2023-12-12",
+      "articles": 126,
+      "efYd": "2023-12-12",
+      "fetched": "2026-11-27",
+      "lsId": "002813",
+      "lsiSeq": "256541",
+      "sha256": "d79c58db91e8d361",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=256541&efYd=20231212",
+      "via": "api"
+    },
+    "2024-10-02_제34927호": {
+      "ancNo": "34927",
+      "ancYd": "2024-10-02",
+      "articles": 127,
+      "efYd": "2024-10-02",
+      "fetched": "2026-11-27",
+      "lsId": "002813",
+      "lsiSeq": "265609",
+      "sha256": "037e0fb0fdaebb9c",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265609&efYd=20241002",
+      "via": "api"
+    },
+    "2025-12-23_제35931호": {
+      "ancNo": "35931",
+      "ancYd": "2025-12-23",
+      "articles": 129,
+      "efYd": "2025-12-23",
+      "fetched": "2026-11-27",
+      "lsId": "002813",
+      "lsiSeq": "280453",
+      "sha256": "c4924c95b2af0a4e",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280453&efYd=20251223",
+      "via": "api"
+    },
+    "2026-10-01_제36675호": {
+      "ancNo": "36675",
+      "ancYd": "2026-09-15",
+      "articles": 129,
+      "efYd": "2026-10-01",
+      "fetched": "2026-10-06",
+      "lsId": "002813",
+      "lsiSeq": "289701",
+      "sha256": "bec965781863c57d",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&efYd=20261001",
+      "via": "api"
+    }
+  },
+  "국민연금 기준소득월액 하한액과 상한액": {
+    "2026-07-01_고시제2026-31호": {
+      "admRulId": "2035959",
+      "admRulSeq": "2100000274228",
+      "ancNo": "2026-31",
+      "ancYd": "2026-02-02",
+      "articles": 0,
+      "efYd": "2026-07-01",
+      "fetched": "2026-12-04",
+      "kind": "고시",
+      "sha256": "8d3083514d3282e0",
+      "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000274228",
+      "via": "api-admrul"
+    }
+  },
+  "국민연금법": {
+    "2025-11-25_제21146호": {
+      "ancNo": "21146",
+      "ancYd": "2025-11-25",
+      "articles": 163,
+      "efYd": "2025-11-25",
+      "fetched": "2026-12-04",
+      "lsId": "001781",
+      "lsiSeq": "279865",
+      "sha256": "f1065b5648756f07",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279865&efYd=20251125",
+      "via": "api"
+    },
+    "2026-10-20_제22096호": {
+      "ancNo": "22096",
+      "ancYd": "2026-10-20",
+      "articles": 163,
+      "efYd": "2026-10-20",
+      "fetched": "2026-11-30",
+      "lsId": "001781",
+      "lsiSeq": "291347",
+      "sha256": "c6fa4de3ce553d83",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291347&efYd=20261020",
+      "via": "api"
+    }
+  },
+  "국민연금법 시행령": {
+    "2026-01-01_제35602호": {
+      "ancNo": "35602",
+      "ancYd": "2025-06-25",
+      "articles": 161,
+      "efYd": "2026-01-01",
+      "fetched": "2026-11-30",
+      "lsId": "002833",
+      "lsiSeq": "272577",
+      "sha256": "d470904fdfbd67f2",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=272577&efYd=20260101",
+      "via": "api"
+    }
+  },
+  "국세기본법": {
+    "2023-04-01_제19189호": {
+      "ancNo": "19189",
+      "ancYd": "2022-12-31",
+      "articles": 139,
+      "efYd": "2023-04-01",
+      "fetched": "2026-09-29",
+      "lsId": "001586",
+      "lsiSeq": "247433",
+      "sha256": "f750d482f5d7c633",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=247433&efYd=20230401",
+      "via": "api"
+    },
+    "2024-04-01_제19926호": {
+      "ancNo": "19926",
+      "ancYd": "2023-12-31",
+      "articles": 139,
+      "efYd": "2024-04-01",
+      "fetched": "2026-09-29",
+      "lsId": "001586",
+      "lsiSeq": "257977",
+      "sha256": "600b07726714f2c1",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257977&efYd=20240401",
+      "via": "api"
+    },
+    "2025-03-14_제20774호": {
+      "ancNo": "20774",
+      "ancYd": "2025-03-14",
+      "articles": 139,
+      "efYd": "2025-03-14",
+      "fetched": "2026-09-29",
+      "lsId": "001586",
+      "lsiSeq": "269803",
+      "sha256": "b0b163841cd79747",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=269803&efYd=20250314",
+      "via": "api"
+    },
+    "2025-11-11_제21134호": {
+      "ancNo": "21134",
+      "ancYd": "2025-11-11",
+      "articles": 142,
+      "efYd": "2025-11-11",
+      "fetched": "2026-09-29",
+      "lsId": "001586",
+      "lsiSeq": "279813",
+      "sha256": "a72decb94b11f656",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279813&efYd=20251111",
+      "via": "api"
+    },
+    "2026-07-01_제21212호": {
+      "ancNo": "21212",
+      "ancYd": "2025-12-23",
+      "articles": 142,
+      "efYd": "2026-07-01",
+      "fetched": "2026-11-28",
+      "lsId": "001586",
+      "lsiSeq": "280373",
+      "sha256": "5d21ae01c8ccb31c",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280373&efYd=20260701",
+      "via": "api"
+    },
+    "2026-08-11_제21860호": {
+      "ancNo": "21860",
+      "ancYd": "2026-08-11",
+      "articles": 142,
+      "efYd": "2026-08-11",
+      "fetched": "2026-09-29",
+      "lsId": "001586",
+      "lsiSeq": "288571",
+      "sha256": "882cf94bf824887a",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288571&efYd=20260811",
+      "via": "api"
+    },
+    "2026-10-02_제21987호": {
+      "ancNo": "21987",
+      "ancYd": "2026-09-29",
+      "articles": 142,
+      "efYd": "2026-10-02",
+      "fetched": "2026-09-30",
+      "lsId": "001586",
+      "lsiSeq": "289999",
+      "sha256": "54700f9dcdd721e4",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289999&efYd=20261002",
+      "via": "api"
+    }
+  },
+  "국세기본법 시행령": {
+    "2023-04-01_제33276호": {
+      "ancNo": "33276",
+      "ancYd": "2023-02-28",
+      "articles": 142,
+      "efYd": "2023-04-01",
+      "fetched": "2026-09-29",
+      "lsId": "002884",
+      "lsiSeq": "248239",
+      "sha256": "cc0b03e6377f3ed2",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=248239&efYd=20230401",
+      "via": "api"
+    },
+    "2024-04-01_제34261호": {
+      "ancNo": "34261",
+      "ancYd": "2024-02-29",
+      "articles": 142,
+      "efYd": "2024-04-01",
+      "fetched": "2026-09-29",
+      "lsId": "002884",
+      "lsiSeq": "260883",
+      "sha256": "030bdbc0d33b7e9a",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=260883&efYd=20240401",
+      "via": "api"
+    },
+    "2024-12-27_제35038호": {
+      "ancNo": "35038",
+      "ancYd": "2024-12-03",
+      "articles": 142,
+      "efYd": "2024-12-27",
+      "fetched": "2026-09-29",
+      "lsId": "002884",
+      "lsiSeq": "266783",
+      "sha256": "c6d2bb5d5646fa8d",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=266783&efYd=20241227",
+      "via": "api"
+    },
+    "2025-02-28_제35345호": {
+      "ancNo": "35345",
+      "ancYd": "2025-02-28",
+      "articles": 142,
+      "efYd": "2025-02-28",
+      "fetched": "2026-09-29",
+      "lsId": "002884",
+      "lsiSeq": "269537",
+      "sha256": "7168e5acbcc97511",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=269537&efYd=20250228",
+      "via": "api"
+    },
+    "2025-09-15_제35552호": {
+      "ancNo": "35552",
+      "ancYd": "2025-06-02",
+      "articles": 147,
+      "efYd": "2025-09-15",
+      "fetched": "2026-09-29",
+      "lsId": "002884",
+      "lsiSeq": "271387",
+      "sha256": "4617e9d11db342d3",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=271387&efYd=20250915",
+      "via": "api"
+    },
+    "2026-07-01_제36125호": {
+      "ancNo": "36125",
+      "ancYd": "2026-02-27",
+      "articles": 147,
+      "efYd": "2026-07-01",
+      "fetched": "2026-09-29",
+      "lsId": "002884",
+      "lsiSeq": "283623",
+      "sha256": "12246d158296536d",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283623&efYd=20260701",
+      "via": "api"
+    }
+  },
+  "국세징수법": {
+    "2026-10-02_제21490호": {
+      "ancNo": "21490",
+      "ancYd": "2026-03-24",
+      "articles": 121,
+      "efYd": "2026-10-02",
+      "fetched": "2026-11-30",
+      "lsId": "001585",
+      "lsiSeq": "290683",
+      "sha256": "7cf1e948ff481707",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290683&efYd=20261002",
+      "via": "api"
+    }
+  },
+  "국세징수법 시행령": {
+    "2026-10-01_제36126호": {
+      "ancNo": "36126",
+      "ancYd": "2026-02-27",
+      "articles": 115,
+      "efYd": "2026-10-01",
+      "fetched": "2026-11-30",
+      "lsId": "002891",
+      "lsiSeq": "283487",
+      "sha256": "9b1634c53d94283a",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283487&efYd=20261001",
+      "via": "api"
+    }
+  },
+  "근로자퇴직급여 보장법": {
+    "2025-11-11_제21135호": {
+      "ancNo": "21135",
+      "ancYd": "2025-11-11",
+      "articles": 68,
+      "efYd": "2025-11-11",
+      "fetched": "2026-10-06",
+      "lsId": "009883",
+      "lsiSeq": "279829",
+      "sha256": "c589b349842823bd",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279829&efYd=20251111",
+      "via": "api"
+    },
+    "2026-09-18_제21475호": {
+      "ancNo": "21475",
+      "ancYd": "2026-03-17",
+      "articles": 68,
+      "efYd": "2026-09-18",
+      "fetched": "2026-10-06",
+      "lsId": "009883",
+      "lsiSeq": "284455",
+      "sha256": "8b828c8ce55c1cad",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=284455&efYd=20260918",
+      "via": "api"
+    }
+  },
+  "근로자퇴직급여 보장법 시행령": {
+    "2024-05-28_제34533호": {
+      "ancNo": "34533",
+      "ancYd": "2024-05-28",
+      "articles": 79,
+      "efYd": "2024-05-28",
+      "fetched": "2026-10-06",
+      "lsId": "010035",
+      "lsiSeq": "262801",
+      "sha256": "9d802fa4feb79afd",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=262801&efYd=20240528",
+      "via": "api"
+    },
+    "2026-03-24_제36220호": {
+      "ancNo": "36220",
+      "ancYd": "2026-03-24",
+      "articles": 79,
+      "efYd": "2026-03-24",
+      "fetched": "2026-10-06",
+      "lsId": "010035",
+      "lsiSeq": "284693",
+      "sha256": "03831bc497bbd4a0",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=284693&efYd=20260324",
+      "via": "api"
+    }
+  },
+  "노인장기요양보험법": {
+    "2024-07-03_제19888호": {
+      "ancNo": "19888",
+      "ancYd": "2024-01-02",
+      "articles": 92,
+      "efYd": "2024-07-03",
+      "fetched": "2026-11-27",
+      "lsId": "010436",
+      "lsiSeq": "257849",
+      "sha256": "108b4ec47b617a06",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257849&efYd=20240703",
+      "via": "api"
+    },
+    "2025-12-30_제21257호": {
+      "ancNo": "21257",
+      "ancYd": "2025-12-30",
+      "articles": 93,
+      "efYd": "2025-12-30",
+      "fetched": "2026-10-06",
+      "lsId": "010436",
+      "lsiSeq": "281921",
+      "sha256": "fa3659eb08be0b3e",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=281921&efYd=20251230",
+      "via": "api"
+    },
+    "2026-05-26_제21690호": {
+      "ancNo": "21690",
+      "ancYd": "2026-05-26",
+      "articles": 94,
+      "efYd": "2026-05-26",
+      "fetched": "2026-10-06",
+      "lsId": "010436",
+      "lsiSeq": "286217",
+      "sha256": "a323de95dbe7026e",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286217&efYd=20260526",
+      "via": "api"
+    },
+    "2026-11-27_제21690호": {
+      "ancNo": "21690",
+      "ancYd": "2026-05-26",
+      "articles": 94,
+      "efYd": "2026-11-27",
+      "fetched": "2026-11-28",
+      "lsId": "010436",
+      "lsiSeq": "286217",
+      "sha256": "110a48f9d5461a36",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286217&efYd=20261127",
+      "via": "api"
+    }
+  },
+  "노인장기요양보험법 시행령": {
+    "2023-06-22_제33420호": {
+      "ancNo": "33420",
+      "ancYd": "2023-04-18",
+      "articles": 52,
+      "efYd": "2023-06-22",
+      "fetched": "2026-11-27",
+      "lsId": "010526",
+      "lsiSeq": "249977",
+      "sha256": "0f1b27f044427366",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=249977&efYd=20230622",
+      "via": "api"
+    },
+    "2024-07-03_제34640호": {
+      "ancNo": "34640",
+      "ancYd": "2024-07-02",
+      "articles": 53,
+      "efYd": "2024-07-03",
+      "fetched": "2026-11-27",
+      "lsId": "010526",
+      "lsiSeq": "263543",
+      "sha256": "d5cbfc085e958359",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=263543&efYd=20240703",
+      "via": "api"
+    },
+    "2025-07-01_제35626호": {
+      "ancNo": "35626",
+      "ancYd": "2025-07-01",
+      "articles": 56,
+      "efYd": "2025-07-01",
+      "fetched": "2026-11-27",
+      "lsId": "010526",
+      "lsiSeq": "272625",
+      "sha256": "8f10bbfb517dec8d",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=272625&efYd=20250701",
+      "via": "api"
+    },
+    "2026-05-12_제36325호": {
+      "ancNo": "36325",
+      "ancYd": "2026-05-12",
+      "articles": 56,
+      "efYd": "2026-05-12",
+      "fetched": "2026-10-06",
+      "lsId": "010526",
+      "lsiSeq": "286011",
+      "sha256": "0b78ecec74145c64",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286011&efYd=20260512",
+      "via": "api"
+    }
+  },
+  "법인세법": {
+    "2026-07-01_제21217호": {
+      "ancNo": "21217",
+      "ancYd": "2025-12-23",
+      "articles": 213,
+      "efYd": "2026-07-01",
+      "fetched": "2026-11-30",
+      "lsId": "001563",
+      "lsiSeq": "280349",
+      "sha256": "80d1ce493fe5b77f",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280349&efYd=20260701",
+      "via": "api"
+    }
+  },
+  "법인세법 시행규칙": {
+    "2023-07-03_제01003호": {
+      "ancNo": "01003",
+      "ancYd": "2023-07-03",
+      "articles": 129,
+      "efYd": "2023-07-03",
+      "fetched": "2026-11-28",
+      "lsId": "007229",
+      "lsiSeq": "252317",
+      "sha256": "d3b27797994c0369",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=252317&efYd=20230703",
+      "via": "api"
+    },
+    "2024-11-11_제01085호": {
+      "ancNo": "01085",
+      "ancYd": "2024-11-11",
+      "articles": 130,
+      "efYd": "2024-11-11",
+      "fetched": "2026-11-28",
+      "lsId": "007229",
+      "lsiSeq": "266387",
+      "sha256": "b98059e35001c4ce",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=266387&efYd=20241111",
+      "via": "api"
+    },
+    "2025-10-31_제01146호": {
+      "ancNo": "01146",
+      "ancYd": "2025-10-31",
+      "articles": 131,
+      "efYd": "2025-10-31",
+      "fetched": "2026-11-28",
+      "lsId": "007229",
+      "lsiSeq": "279435",
+      "sha256": "ec8f4adc8429168c",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279435&efYd=20251031",
+      "via": "api"
+    },
+    "2026-07-01_제00037호": {
+      "ancNo": "00037",
+      "ancYd": "2026-07-01",
+      "articles": 131,
+      "efYd": "2026-07-01",
+      "fetched": "2026-11-28",
+      "lsId": "007229",
+      "lsiSeq": "287787",
+      "sha256": "e82b5cfb639c2e04",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287787&efYd=20260701",
+      "via": "api"
+    }
+  },
+  "법인세법 시행령": {
+    "2026-10-01_제36738호": {
+      "ancNo": "36738",
+      "ancYd": "2026-09-30",
+      "articles": 269,
+      "efYd": "2026-10-01",
+      "fetched": "2026-11-30",
+      "lsId": "003608",
+      "lsiSeq": "290843",
+      "sha256": "23ebd936c13f0e71",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290843&efYd=20261001",
+      "via": "api"
+    }
+  },
+  "부가가치세법": {
+    "2023-07-01_제19194호": {
+      "ancNo": "19194",
+      "ancYd": "2022-12-31",
+      "articles": 84,
+      "efYd": "2023-07-01",
+      "fetched": "2026-09-29",
+      "lsId": "001571",
+      "lsiSeq": "247465",
+      "sha256": "d136222a374dd174",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=247465&efYd=20230701",
+      "via": "api"
+    },
+    "2024-01-01_제19931호": {
+      "ancNo": "19931",
+      "ancYd": "2023-12-31",
+      "articles": 84,
+      "efYd": "2024-01-01",
+      "fetched": "2026-09-29",
+      "lsId": "001571",
+      "lsiSeq": "257973",
+      "sha256": "a3e5be43be35c078",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257973&efYd=20240101",
+      "via": "api"
+    },
+    "2024-07-01_제19931호": {
+      "ancNo": "19931",
+      "ancYd": "2023-12-31",
+      "articles": 84,
+      "efYd": "2024-07-01",
+      "fetched": "2026-09-29",
+      "lsId": "001571",
+      "lsiSeq": "257973",
+      "sha256": "87d4c0d236eec5a3",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257973&efYd=20240701",
+      "via": "api"
+    },
+    "2025-01-01_제20614호": {
+      "ancNo": "20614",
+      "ancYd": "2024-12-31",
+      "articles": 85,
+      "efYd": "2025-01-01",
+      "fetched": "2026-09-29",
+      "lsId": "001571",
+      "lsiSeq": "267579",
+      "sha256": "5e2a1f598429025e",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=267579&efYd=20250101",
+      "via": "api"
+    },
+    "2025-07-01_제20776호": {
+      "ancNo": "20776",
+      "ancYd": "2025-03-14",
+      "articles": 85,
+      "efYd": "2025-07-01",
+      "fetched": "2026-09-29",
+      "lsId": "001571",
+      "lsiSeq": "269797",
+      "sha256": "885c80ee76140c1d",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=269797&efYd=20250701",
+      "via": "api"
+    },
+    "2026-01-02_제21065호": {
+      "ancNo": "21065",
+      "ancYd": "2025-10-01",
+      "articles": 85,
+      "efYd": "2026-01-02",
+      "fetched": "2026-09-29",
+      "lsId": "001571",
+      "lsiSeq": "276117",
+      "sha256": "e3e23153dd10c0eb",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=276117&efYd=20260102",
+      "via": "api"
+    }
+  },
+  "부가가치세법 시행규칙": {
+    "2023-12-27_제01030호": {
+      "ancNo": "01030",
+      "ancYd": "2023-12-27",
+      "articles": 83,
+      "efYd": "2023-12-27",
+      "fetched": "2026-09-29",
+      "lsId": "007289",
+      "lsiSeq": "257459",
+      "sha256": "9d9eccac6736ef23",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257459&efYd=20231227",
+      "via": "api"
+    },
+    "2024-03-22_제01055호": {
+      "ancNo": "01055",
+      "ancYd": "2024-03-22",
+      "articles": 85,
+      "efYd": "2024-03-22",
+      "fetched": "2026-09-29",
+      "lsId": "007289",
+      "lsiSeq": "261245",
+      "sha256": "351367cbc0822610",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=261245&efYd=20240322",
+      "via": "api"
+    },
+    "2024-07-01_제01055호": {
+      "ancNo": "01055",
+      "ancYd": "2024-03-22",
+      "articles": 85,
+      "efYd": "2024-07-01",
+      "fetched": "2026-09-29",
+      "lsId": "007289",
+      "lsiSeq": "261245",
+      "sha256": "fdc66b64bbed1183",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=261245&efYd=20240701",
+      "via": "api"
+    },
+    "2025-03-21_제01116호": {
+      "ancNo": "01116",
+      "ancYd": "2025-03-21",
+      "articles": 85,
+      "efYd": "2025-03-21",
+      "fetched": "2026-09-29",
+      "lsId": "007289",
+      "lsiSeq": "270263",
+      "sha256": "ed0e1b7d6d6a6d8c",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=270263&efYd=20250321",
+      "via": "api"
+    },
+    "2025-12-30_제01152호": {
+      "ancNo": "01152",
+      "ancYd": "2025-12-30",
+      "articles": 85,
+      "efYd": "2025-12-30",
+      "fetched": "2026-09-29",
+      "lsId": "007289",
+      "lsiSeq": "282239",
+      "sha256": "2f283df293c3f179",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=282239&efYd=20251230",
+      "via": "api"
+    },
+    "2026-04-01_제00009호": {
+      "ancNo": "00009",
+      "ancYd": "2026-03-20",
+      "articles": 85,
+      "efYd": "2026-04-01",
+      "fetched": "2026-09-29",
+      "lsId": "007289",
+      "lsiSeq": "284995",
+      "sha256": "09206563a77b91db",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=284995&efYd=20260401",
+      "via": "api"
+    }
+  },
+  "부가가치세법 시행령": {
+    "2023-12-26_제34019호": {
+      "ancNo": "34019",
+      "ancYd": "2023-12-26",
+      "articles": 130,
+      "efYd": "2023-12-26",
+      "fetched": "2026-09-29",
+      "lsId": "003666",
+      "lsiSeq": "257167",
+      "sha256": "4c08ee7634fcf3f7",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257167&efYd=20231226",
+      "via": "api"
+    },
+    "2024-05-17_제34488호": {
+      "ancNo": "34488",
+      "ancYd": "2024-05-07",
+      "articles": 130,
+      "efYd": "2024-05-17",
+      "fetched": "2026-09-29",
+      "lsId": "003666",
+      "lsiSeq": "262409",
+      "sha256": "513b2b32814e23fc",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=262409&efYd=20240517",
+      "via": "api"
+    },
+    "2024-11-12_제34993호": {
+      "ancNo": "34993",
+      "ancYd": "2024-11-12",
+      "articles": 130,
+      "efYd": "2024-11-12",
+      "fetched": "2026-09-29",
+      "lsId": "003666",
+      "lsiSeq": "266375",
+      "sha256": "25afad162a6e70dd",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=266375&efYd=20241112",
+      "via": "api"
+    },
+    "2025-02-28_제35353호": {
+      "ancNo": "35353",
+      "ancYd": "2025-02-28",
+      "articles": 131,
+      "efYd": "2025-02-28",
+      "fetched": "2026-09-29",
+      "lsId": "003666",
+      "lsiSeq": "269547",
+      "sha256": "b34dab7db39fe654",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=269547&efYd=20250228",
+      "via": "api"
+    },
+    "2025-11-28_제35881호": {
+      "ancNo": "35881",
+      "ancYd": "2025-11-28",
+      "articles": 131,
+      "efYd": "2025-11-28",
+      "fetched": "2026-09-29",
+      "lsId": "003666",
+      "lsiSeq": "279953",
+      "sha256": "406d7ee129e816a4",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279953&efYd=20251128",
+      "via": "api"
+    },
+    "2026-04-01_제36133호": {
+      "ancNo": "36133",
+      "ancYd": "2026-02-27",
+      "articles": 131,
+      "efYd": "2026-04-01",
+      "fetched": "2026-09-29",
+      "lsId": "003666",
+      "lsiSeq": "283641",
+      "sha256": "795de090b4ed458b",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283641&efYd=20260401",
+      "via": "api"
+    }
+  },
+  "산업재해보상보험법": {
+    "2026-07-01_제21375호": {
+      "ancNo": "21375",
+      "ancYd": "2026-02-19",
+      "articles": 161,
+      "efYd": "2026-07-01",
+      "fetched": "2026-11-30",
+      "lsId": "001760",
+      "lsiSeq": "283459",
+      "sha256": "d2a7c1de2d5ff723",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=283459&efYd=20260701",
+      "via": "api"
+    }
+  },
+  "산업재해보상보험법 시행령": {
+    "2026-07-01_제36473호": {
+      "ancNo": "36473",
+      "ancYd": "2026-06-30",
+      "articles": 160,
+      "efYd": "2026-07-01",
+      "fetched": "2026-11-30",
+      "lsId": "003793",
+      "lsiSeq": "287491",
+      "sha256": "8d23c9e034514e82",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=287491&efYd=20260701",
+      "via": "api"
+    }
+  },
+  "소득세법": {
+    "2023-07-01_제19196호": {
+      "ancNo": "19196",
+      "ancYd": "2022-12-31",
+      "articles": 290,
+      "efYd": "2023-07-01",
+      "fetched": "2026-09-29",
+      "lsId": "001565",
+      "lsiSeq": "247467",
+      "sha256": "024ed08ea3fe5173",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=247467&efYd=20230701",
+      "via": "api"
+    },
+    "2024-05-17_제19590호": {
+      "ancNo": "19590",
+      "ancYd": "2023-08-08",
+      "articles": 292,
+      "efYd": "2024-05-17",
+      "fetched": "2026-09-29",
+      "lsId": "001565",
+      "lsiSeq": "253463",
+      "sha256": "0ac2acb8949375b2",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=253463&efYd=20240517",
+      "via": "api"
+    },
+    "2024-07-01_제19933호": {
+      "ancNo": "19933",
+      "ancYd": "2023-12-31",
+      "articles": 292,
+      "efYd": "2024-07-01",
+      "fetched": "2026-09-29",
+      "lsId": "001565",
+      "lsiSeq": "258015",
+      "sha256": "13a173823a38d080",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=258015&efYd=20240701",
+      "via": "api"
+    },
+    "2025-01-01_제20615호": {
+      "ancNo": "20615",
+      "ancYd": "2024-12-31",
+      "articles": 325,
+      "efYd": "2025-01-01",
+      "fetched": "2026-09-29",
+      "lsId": "001565",
+      "lsiSeq": "267581",
+      "sha256": "7a583b607fd9d5d7",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=267581&efYd=20250101",
+      "via": "api"
+    },
+    "2025-10-01_제21065호": {
+      "ancNo": "21065",
+      "ancYd": "2025-10-01",
+      "articles": 325,
+      "efYd": "2025-10-01",
+      "fetched": "2026-09-29",
+      "lsId": "001565",
+      "lsiSeq": "276127",
+      "sha256": "d71363017a024117",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=276127&efYd=20251001",
+      "via": "api"
+    },
+    "2026-04-21_제21548호": {
+      "ancNo": "21548",
+      "ancYd": "2026-04-21",
+      "articles": 325,
+      "efYd": "2026-04-21",
+      "fetched": "2026-09-29",
+      "lsId": "001565",
+      "lsiSeq": "285523",
+      "sha256": "a83e0e5a316f20fe",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=285523&efYd=20260421",
+      "via": "api"
+    },
+    "2026-07-01_제21221호": {
+      "ancNo": "21221",
+      "ancYd": "2025-12-23",
+      "articles": 325,
+      "efYd": "2026-07-01",
+      "fetched": "2026-09-29",
+      "lsId": "001565",
+      "lsiSeq": "280405",
+      "sha256": "a43ec0a3c921752f",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280405&efYd=20260701",
+      "via": "api"
+    }
+  },
+  "소득세법 시행규칙": {
+    "2023-12-29_제01034호": {
+      "ancNo": "01034",
+      "ancYd": "2023-12-29",
+      "articles": 175,
+      "efYd": "2023-12-29",
+      "fetched": "2026-09-29",
+      "lsId": "007507",
+      "lsiSeq": "257931",
+      "sha256": "2a257ba2c8d1d727",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257931&efYd=20231229",
+      "via": "api"
+    },
+    "2024-03-22_제01052호": {
+      "ancNo": "01052",
+      "ancYd": "2024-03-22",
+      "articles": 176,
+      "efYd": "2024-03-22",
+      "fetched": "2026-09-29",
+      "lsId": "007507",
+      "lsiSeq": "261251",
+      "sha256": "eebf825afc699adf",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=261251&efYd=20240322",
+      "via": "api"
+    },
+    "2024-09-10_제01080호": {
+      "ancNo": "01080",
+      "ancYd": "2024-09-10",
+      "articles": 176,
+      "efYd": "2024-09-10",
+      "fetched": "2026-09-29",
+      "lsId": "007507",
+      "lsiSeq": "265265",
+      "sha256": "e3f334fdf1e18248",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265265&efYd=20240910",
+      "via": "api"
+    },
+    "2025-04-01_제01124호": {
+      "ancNo": "01124",
+      "ancYd": "2025-03-21",
+      "articles": 192,
+      "efYd": "2025-04-01",
+      "fetched": "2026-09-29",
+      "lsId": "007507",
+      "lsiSeq": "270249",
+      "sha256": "71c073062fc09e18",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=270249&efYd=20250401",
+      "via": "api"
+    },
+    "2025-07-01_제01132호": {
+      "ancNo": "01132",
+      "ancYd": "2025-06-30",
+      "articles": 193,
+      "efYd": "2025-07-01",
+      "fetched": "2026-09-29",
+      "lsId": "007507",
+      "lsiSeq": "272661",
+      "sha256": "129e0b568f955fb7",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=272661&efYd=20250701",
+      "via": "api"
+    },
+    "2026-07-01_제00033호": {
+      "ancNo": "00033",
+      "ancYd": "2026-05-22",
+      "articles": 195,
+      "efYd": "2026-07-01",
+      "fetched": "2026-09-29",
+      "lsId": "007507",
+      "lsiSeq": "286379",
+      "sha256": "cc99e36799aa9ec7",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286379&efYd=20260701",
+      "via": "api"
+    }
+  },
+  "소득세법 시행령": {
+    "2023-10-01_제33736호": {
+      "ancNo": "33736",
+      "ancYd": "2023-09-26",
+      "articles": 424,
+      "efYd": "2023-10-01",
+      "fetched": "2026-09-29",
+      "lsId": "003956",
+      "lsiSeq": "254955",
+      "sha256": "38eeee1440a22928",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=254955&efYd=20231001",
+      "via": "api"
+    },
+    "2024-05-17_제34488호": {
+      "ancNo": "34488",
+      "ancYd": "2024-05-07",
+      "articles": 427,
+      "efYd": "2024-05-17",
+      "fetched": "2026-09-29",
+      "lsId": "003956",
+      "lsiSeq": "262425",
+      "sha256": "3cdeb09230d9442b",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=262425&efYd=20240517",
+      "via": "api"
+    },
+    "2024-11-12_제34990호": {
+      "ancNo": "34990",
+      "ancYd": "2024-11-12",
+      "articles": 428,
+      "efYd": "2024-11-12",
+      "fetched": "2026-09-29",
+      "lsId": "003956",
+      "lsiSeq": "266275",
+      "sha256": "4dd265ac659a3f9b",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=266275&efYd=20241112",
+      "via": "api"
+    },
+    "2025-02-28_제35349호": {
+      "ancNo": "35349",
+      "ancYd": "2025-02-28",
+      "articles": 467,
+      "efYd": "2025-02-28",
+      "fetched": "2026-09-29",
+      "lsId": "003956",
+      "lsiSeq": "269541",
+      "sha256": "691222ebb03d16ea",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=269541&efYd=20250228",
+      "via": "api"
+    },
+    "2025-11-28_제35878호": {
+      "ancNo": "35878",
+      "ancYd": "2025-11-28",
+      "articles": 467,
+      "efYd": "2025-11-28",
+      "fetched": "2026-09-29",
+      "lsId": "003956",
+      "lsiSeq": "279961",
+      "sha256": "9bc4ffe4657a445d",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279961&efYd=20251128",
+      "via": "api"
+    },
+    "2026-07-01_제36343호": {
+      "ancNo": "36343",
+      "ancYd": "2026-05-22",
+      "articles": 468,
+      "efYd": "2026-07-01",
+      "fetched": "2026-09-29",
+      "lsId": "003956",
+      "lsiSeq": "286211",
+      "sha256": "4a5f5a5929d4184d",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286211&efYd=20260701",
+      "via": "api"
+    },
+    "2026-10-01_제36737호": {
+      "ancNo": "36737",
+      "ancYd": "2026-09-30",
+      "articles": 468,
+      "efYd": "2026-10-01",
+      "fetched": "2026-09-30",
+      "lsId": "003956",
+      "lsiSeq": "290841",
+      "sha256": "c41ed1f3a6c17bd8",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290841&efYd=20261001",
+      "via": "api"
+    }
+  },
+  "수도권정비계획법 시행령": {
+    "2025-10-01_제35811호": {
+      "ancNo": "35811",
+      "ancYd": "2025-10-01",
+      "articles": 39,
+      "efYd": "2025-10-01",
+      "fetched": "2026-10-30",
+      "lsId": "004002",
+      "lsiSeq": "277967",
+      "sha256": "fdcaa8080f60939b",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277967&efYd=20251001",
+      "via": "api"
+    }
+  },
+  "업무용승용차 운행기록 방법에 관한 고시": {
+    "2025-04-01_고시제2025-5호": {
+      "admRulId": "2104628",
+      "admRulSeq": "2100000257314",
+      "ancNo": "2025-5",
+      "ancYd": "2025-04-01",
+      "articles": 4,
+      "efYd": "2025-04-01",
+      "fetched": "2026-09-29",
+      "kind": "고시",
+      "sha256": "6f5e4df4a2cc23df",
+      "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000257314",
+      "via": "api-admrul"
+    }
+  },
+  "원천징수사무처리규정": {
+    "2026-09-21_훈령제2764호": {
+      "admRulId": "37184",
+      "admRulSeq": "2100000285388",
+      "ancNo": "2764",
+      "ancYd": "2026-09-21",
+      "articles": 79,
+      "efYd": "2026-09-21",
+      "fetched": "2026-09-29",
+      "kind": "훈령",
+      "sha256": "101d6a24f48d395f",
+      "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000285388",
+      "via": "api-admrul"
+    }
+  },
+  "월별 건강보험료액의 상한과 하한에 관한 고시": {
+    "2026-01-01_고시제2025-222호": {
+      "admRulId": "62355",
+      "admRulSeq": "2100000270472",
+      "ancNo": "2025-222",
+      "ancYd": "2025-12-24",
+      "articles": 4,
+      "efYd": "2026-01-01",
+      "fetched": "2026-11-27",
+      "kind": "고시",
+      "sha256": "1647359f72cdff39",
+      "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000270472",
+      "via": "api-admrul"
+    }
+  },
+  "인구감소지역 및 인구감소관심지역 지정 고시": {
+    "2026-10-20_고시제2026-61호": {
+      "admRulId": "95283",
+      "admRulSeq": "2100000287086",
+      "ancNo": "2026-61",
+      "ancYd": "2026-10-19",
+      "articles": 0,
+      "efYd": "2026-10-20",
+      "fetched": "2026-11-29",
+      "kind": "고시",
+      "sha256": "c394d2c9c74fd941",
+      "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000287086",
+      "via": "api-admrul"
+    }
+  },
+  "인구감소지역 지정 변경 고시": {
+    "2024-02-27_고시제2024-15호": {
+      "admRulId": "80686",
+      "admRulSeq": "2100000236722",
+      "ancNo": "2024-15",
+      "ancYd": "2024-02-27",
+      "articles": 0,
+      "efYd": "2024-02-27",
+      "fetched": "2026-11-29",
+      "kind": "고시",
+      "sha256": "0074f93866d60598",
+      "source": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000236722",
+      "via": "api-admrul"
+    }
+  },
+  "조세특례제한법": {
+    "2023-12-21_제19504호": {
+      "ancNo": "19504",
+      "ancYd": "2023-06-20",
+      "articles": 435,
+      "efYd": "2023-12-21",
+      "fetched": "2026-09-29",
+      "lsId": "001584",
+      "lsiSeq": "251949",
+      "sha256": "801f973f8b62f580",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=251949&efYd=20231221",
+      "via": "api"
+    },
+    "2024-04-01_제19936호": {
+      "ancNo": "19936",
+      "ancYd": "2023-12-31",
+      "articles": 441,
+      "efYd": "2024-04-01",
+      "fetched": "2026-09-29",
+      "lsId": "001584",
+      "lsiSeq": "257993",
+      "sha256": "bb40597f9b98777a",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257993&efYd=20240401",
+      "via": "api"
+    },
+    "2024-07-10_제19990호": {
+      "ancNo": "19990",
+      "ancYd": "2024-01-09",
+      "articles": 441,
+      "efYd": "2024-07-10",
+      "fetched": "2026-09-29",
+      "lsId": "001584",
+      "lsiSeq": "258533",
+      "sha256": "6ef2cddc7be4a95d",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=258533&efYd=20240710",
+      "via": "api"
+    },
+    "2025-04-01_제20617호": {
+      "ancNo": "20617",
+      "ancYd": "2024-12-31",
+      "articles": 448,
+      "efYd": "2025-04-01",
+      "fetched": "2026-09-29",
+      "lsId": "001584",
+      "lsiSeq": "267555",
+      "sha256": "7d9b9a8beb26feda",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=267555&efYd=20250401",
+      "via": "api"
+    },
+    "2025-11-11_제21138호": {
+      "ancNo": "21138",
+      "ancYd": "2025-11-11",
+      "articles": 449,
+      "efYd": "2025-11-11",
+      "fetched": "2026-09-29",
+      "lsId": "001584",
+      "lsiSeq": "279739",
+      "sha256": "df3c5eb92633ecc4",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279739&efYd=20251111",
+      "via": "api"
+    },
+    "2026-09-18_제21467호": {
+      "ancNo": "21467",
+      "ancYd": "2026-03-17",
+      "articles": 462,
+      "efYd": "2026-09-18",
+      "fetched": "2026-09-29",
+      "lsId": "001584",
+      "lsiSeq": "284389",
+      "sha256": "efaee24730f0fcbb",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=284389&efYd=20260918",
+      "via": "api"
+    },
+    "2027-01-01_제21223호": {
+      "ancNo": "21223",
+      "ancYd": "2025-12-23",
+      "articles": 462,
+      "efYd": "2027-01-01",
+      "fetched": "2026-10-06",
+      "lsId": "001584",
+      "lsiSeq": "280409",
+      "sha256": "13a30993af56eac2",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280409&efYd=20270101",
+      "via": "api"
+    }
+  },
+  "조세특례제한법 시행령": {
+    "2023-12-21_제34011호": {
+      "ancNo": "34011",
+      "ancYd": "2023-12-19",
+      "articles": 425,
+      "efYd": "2023-12-21",
+      "fetched": "2026-09-29",
+      "lsId": "004920",
+      "lsiSeq": "257115",
+      "sha256": "459c58ae732f9cd8",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257115&efYd=20231221",
+      "via": "api"
+    },
+    "2024-05-17_제34488호": {
+      "ancNo": "34488",
+      "ancYd": "2024-05-07",
+      "articles": 431,
+      "efYd": "2024-05-17",
+      "fetched": "2026-09-29",
+      "lsId": "004920",
+      "lsiSeq": "262455",
+      "sha256": "d6f70fccb6372111",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=262455&efYd=20240517",
+      "via": "api"
+    },
+    "2024-12-27_제35089호": {
+      "ancNo": "35089",
+      "ancYd": "2024-12-24",
+      "articles": 431,
+      "efYd": "2024-12-27",
+      "fetched": "2026-09-29",
+      "lsId": "004920",
+      "lsiSeq": "267261",
+      "sha256": "dc0a438e2df60d1c",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=267261&efYd=20241227",
+      "via": "api"
+    },
+    "2025-04-01_제35347호": {
+      "ancNo": "35347",
+      "ancYd": "2025-02-28",
+      "articles": 436,
+      "efYd": "2025-04-01",
+      "fetched": "2026-09-29",
+      "lsId": "004920",
+      "lsiSeq": "269473",
+      "sha256": "9eff519e571fbf8a",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=269473&efYd=20250401",
+      "via": "api"
+    },
+    "2025-11-28_제35877호": {
+      "ancNo": "35877",
+      "ancYd": "2025-11-28",
+      "articles": 439,
+      "efYd": "2025-11-28",
+      "fetched": "2026-09-29",
+      "lsId": "004920",
+      "lsiSeq": "279959",
+      "sha256": "47a5d53ca47226f5",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279959&efYd=20251128",
+      "via": "api"
+    },
+    "2026-05-22_제36342호": {
+      "ancNo": "36342",
+      "ancYd": "2026-05-22",
+      "articles": 450,
+      "efYd": "2026-05-22",
+      "fetched": "2026-09-29",
+      "lsId": "004920",
+      "lsiSeq": "286209",
+      "sha256": "d321c7b311b23323",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286209&efYd=20260522",
+      "via": "api"
+    },
+    "2026-09-18_제36587호": {
+      "ancNo": "36587",
+      "ancYd": "2026-08-18",
+      "articles": 450,
+      "efYd": "2026-09-18",
+      "fetched": "2026-09-29",
+      "lsId": "004920",
+      "lsiSeq": "288915",
+      "sha256": "e19aad9dc2a3d79c",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288915&efYd=20260918",
+      "via": "api"
+    }
+  },
+  "중소기업기본법 시행령": {
+    "2023-12-21_제34011호": {
+      "ancNo": "34011",
+      "ancYd": "2023-12-19",
+      "articles": 38,
+      "efYd": "2023-12-21",
+      "fetched": "2026-09-29",
+      "lsId": "004958",
+      "lsiSeq": "257117",
+      "sha256": "07d357f775cc0915",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257117&efYd=20231221",
+      "via": "api"
+    },
+    "2024-08-28_제34850호": {
+      "ancNo": "34850",
+      "ancYd": "2024-08-20",
+      "articles": 38,
+      "efYd": "2024-08-28",
+      "fetched": "2026-09-29",
+      "lsId": "004958",
+      "lsiSeq": "265005",
+      "sha256": "385026f9874940ef",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265005&efYd=20240828",
+      "via": "api"
+    },
+    "2025-12-23_제35939호": {
+      "ancNo": "35939",
+      "ancYd": "2025-12-23",
+      "articles": 38,
+      "efYd": "2025-12-23",
+      "fetched": "2026-09-29",
+      "lsId": "004958",
+      "lsiSeq": "280599",
+      "sha256": "27fe12232f466836",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280599&efYd=20251223",
+      "via": "api"
+    },
+    "2026-01-02_제35947호": {
+      "ancNo": "35947",
+      "ancYd": "2025-12-30",
+      "articles": 38,
+      "efYd": "2026-01-02",
+      "fetched": "2026-09-29",
+      "lsId": "004958",
+      "lsiSeq": "281337",
+      "sha256": "2a46e9c3808ea888",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=281337&efYd=20260102",
+      "via": "api"
+    }
+  },
+  "지방세법": {
+    "2023-07-10_제19430호": {
+      "ancNo": "19430",
+      "ancYd": "2023-06-09",
+      "articles": 246,
+      "efYd": "2023-07-10",
+      "fetched": "2026-09-29",
+      "lsId": "001649",
+      "lsiSeq": "251647",
+      "sha256": "729bec6efee45484",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=251647&efYd=20230710",
+      "via": "api"
+    },
+    "2024-04-01_제19860호": {
+      "ancNo": "19860",
+      "ancYd": "2023-12-29",
+      "articles": 247,
+      "efYd": "2024-04-01",
+      "fetched": "2026-09-29",
+      "lsId": "001649",
+      "lsiSeq": "257489",
+      "sha256": "2ef60f6f66e4b3bb",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257489&efYd=20240401",
+      "via": "api"
+    },
+    "2025-01-01_제20630호": {
+      "ancNo": "20630",
+      "ancYd": "2024-12-31",
+      "articles": 254,
+      "efYd": "2025-01-01",
+      "fetched": "2026-09-29",
+      "lsId": "001649",
+      "lsiSeq": "268065",
+      "sha256": "40c0c55e9f21aff9",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268065&efYd=20250101",
+      "via": "api"
+    },
+    "2025-10-01_제21065호": {
+      "ancNo": "21065",
+      "ancYd": "2025-10-01",
+      "articles": 254,
+      "efYd": "2025-10-01",
+      "fetched": "2026-09-29",
+      "lsId": "001649",
+      "lsiSeq": "276349",
+      "sha256": "f0b839a7298fde24",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=276349&efYd=20251001",
+      "via": "api"
+    },
+    "2026-07-01_제21308호": {
+      "ancNo": "21308",
+      "ancYd": "2025-12-31",
+      "articles": 254,
+      "efYd": "2026-07-01",
+      "fetched": "2026-09-29",
+      "lsId": "001649",
+      "lsiSeq": "282559",
+      "sha256": "59554c87cf5a24c9",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=282559&efYd=20260701",
+      "via": "api"
+    }
+  },
+  "지방세법 시행령": {
+    "2023-12-21_제34011호": {
+      "ancNo": "34011",
+      "ancYd": "2023-12-19",
+      "articles": 234,
+      "efYd": "2023-12-21",
+      "fetched": "2026-09-29",
+      "lsId": "005077",
+      "lsiSeq": "257123",
+      "sha256": "2d22ab22ab8c2c26",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=257123&efYd=20231221",
+      "via": "api"
+    },
+    "2024-05-28_제34528호": {
+      "ancNo": "34528",
+      "ancYd": "2024-05-28",
+      "articles": 237,
+      "efYd": "2024-05-28",
+      "fetched": "2026-09-29",
+      "lsId": "005077",
+      "lsiSeq": "262781",
+      "sha256": "948ca481ee9fd5ff",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=262781&efYd=20240528",
+      "via": "api"
+    },
+    "2024-09-15_제34881호": {
+      "ancNo": "34881",
+      "ancYd": "2024-09-10",
+      "articles": 237,
+      "efYd": "2024-09-15",
+      "fetched": "2026-09-29",
+      "lsId": "005077",
+      "lsiSeq": "265233",
+      "sha256": "07f6c66f39bc0915",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=265233&efYd=20240915",
+      "via": "api"
+    },
+    "2025-05-27_제35544호": {
+      "ancNo": "35544",
+      "ancYd": "2025-05-27",
+      "articles": 240,
+      "efYd": "2025-05-27",
+      "fetched": "2026-09-29",
+      "lsId": "005077",
+      "lsiSeq": "271283",
+      "sha256": "0d90e8d8f336fc5e",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=271283&efYd=20250527",
+      "via": "api"
+    },
+    "2025-11-25_제35858호": {
+      "ancNo": "35858",
+      "ancYd": "2025-11-25",
+      "articles": 240,
+      "efYd": "2025-11-25",
+      "fetched": "2026-09-29",
+      "lsId": "005077",
+      "lsiSeq": "279907",
+      "sha256": "fd07d8b36ff448f1",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=279907&efYd=20251125",
+      "via": "api"
+    },
+    "2026-09-18_제36586호": {
+      "ancNo": "36586",
+      "ancYd": "2026-08-18",
+      "articles": 241,
+      "efYd": "2026-09-18",
+      "fetched": "2026-09-29",
+      "lsId": "005077",
+      "lsiSeq": "288831",
+      "sha256": "9a62b693c27d5bdd",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288831&efYd=20260918",
+      "via": "api"
+    },
+    "2026-10-01_제36736호": {
+      "ancNo": "36736",
+      "ancYd": "2026-09-30",
+      "articles": 241,
+      "efYd": "2026-10-01",
+      "fetched": "2026-09-30",
+      "lsId": "005077",
+      "lsiSeq": "290815",
+      "sha256": "2d617da41fb84dd1",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=290815&efYd=20261001",
+      "via": "api"
+    }
+  },
+  "지방세특례제한법": {
+    "2023-06-05_제19228호": {
+      "ancNo": "19228",
+      "ancYd": "2023-03-04",
+      "articles": 251,
+      "efYd": "2023-06-05",
+      "fetched": "2026-09-29",
+      "lsId": "011178",
+      "lsiSeq": "248519",
+      "sha256": "595a5775760ef3ca",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=248519&efYd=20230605",
+      "via": "api"
+    },
+    "2024-05-17_제19590호": {
+      "ancNo": "19590",
+      "ancYd": "2023-08-08",
+      "articles": 258,
+      "efYd": "2024-05-17",
+      "fetched": "2026-09-29",
+      "lsId": "011178",
+      "lsiSeq": "253489",
+      "sha256": "b610e756650d3344",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=253489&efYd=20240517",
+      "via": "api"
+    },
+    "2024-09-15_제19702호": {
+      "ancNo": "19702",
+      "ancYd": "2023-09-14",
+      "articles": 258,
+      "efYd": "2024-09-15",
+      "fetched": "2026-09-29",
+      "lsId": "011178",
+      "lsiSeq": "254821",
+      "sha256": "947a8d085d7361a0",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=254821&efYd=20240915",
+      "via": "api"
+    },
+    "2025-01-01_제20632호": {
+      "ancNo": "20632",
+      "ancYd": "2024-12-31",
+      "articles": 261,
+      "efYd": "2025-01-01",
+      "fetched": "2026-09-29",
+      "lsId": "011178",
+      "lsiSeq": "268023",
+      "sha256": "9b661a2f0cf3ba66",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268023&efYd=20250101",
+      "via": "api"
+    },
+    "2025-12-31_제21309호": {
+      "ancNo": "21309",
+      "ancYd": "2025-12-31",
+      "articles": 261,
+      "efYd": "2025-12-31",
+      "fetched": "2026-09-29",
+      "lsId": "011178",
+      "lsiSeq": "282551",
+      "sha256": "c6b5cbfb35b97a06",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=282551&efYd=20251231",
+      "via": "api"
+    },
+    "2026-06-02_제21738호": {
+      "ancNo": "21738",
+      "ancYd": "2026-06-02",
+      "articles": 267,
+      "efYd": "2026-06-02",
+      "fetched": "2026-09-29",
+      "lsId": "011178",
+      "lsiSeq": "286607",
+      "sha256": "d071abe1915d875c",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=286607&efYd=20260602",
+      "via": "api"
+    }
+  },
+  "지방세특례제한법 시행령": {
+    "2023-06-05_제33382호": {
+      "ancNo": "33382",
+      "ancYd": "2023-04-11",
+      "articles": 171,
+      "efYd": "2023-06-05",
+      "fetched": "2026-09-29",
+      "lsId": "011278",
+      "lsiSeq": "249693",
+      "sha256": "dfceff25efd160a0",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=249693&efYd=20230605",
+      "via": "api"
+    },
+    "2024-05-17_제34488호": {
+      "ancNo": "34488",
+      "ancYd": "2024-05-07",
+      "articles": 173,
+      "efYd": "2024-05-17",
+      "fetched": "2026-09-29",
+      "lsId": "011278",
+      "lsiSeq": "262463",
+      "sha256": "2d6377f84c7ef90f",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=262463&efYd=20240517",
+      "via": "api"
+    },
+    "2024-12-27_제35089호": {
+      "ancNo": "35089",
+      "ancYd": "2024-12-24",
+      "articles": 173,
+      "efYd": "2024-12-27",
+      "fetched": "2026-09-29",
+      "lsId": "011278",
+      "lsiSeq": "267269",
+      "sha256": "2a4941163aeb4675",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=267269&efYd=20241227",
+      "via": "api"
+    },
+    "2025-01-01_제35178호": {
+      "ancNo": "35178",
+      "ancYd": "2024-12-31",
+      "articles": 175,
+      "efYd": "2025-01-01",
+      "fetched": "2026-09-29",
+      "lsId": "011278",
+      "lsiSeq": "268015",
+      "sha256": "e610665db258fe6f",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268015&efYd=20250101",
+      "via": "api"
+    },
+    "2025-10-01_제35811호": {
+      "ancNo": "35811",
+      "ancYd": "2025-10-01",
+      "articles": 175,
+      "efYd": "2025-10-01",
+      "fetched": "2026-09-29",
+      "lsId": "011278",
+      "lsiSeq": "277771",
+      "sha256": "74f77ba9e256190c",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=277771&efYd=20251001",
+      "via": "api"
+    },
+    "2026-09-18_제36587호": {
+      "ancNo": "36587",
+      "ancYd": "2026-08-18",
+      "articles": 178,
+      "efYd": "2026-09-18",
+      "fetched": "2026-09-29",
+      "lsId": "011278",
+      "lsiSeq": "288917",
+      "sha256": "6526bf448196cd5e",
+      "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288917&efYd=20260918",
+      "via": "api"
+    }
+  },
+  "한·미 조세조약": {
+    "1979-10-20_조약제693호": {
+      "ancNo": "693",
+      "ancYd": "1976-06-04",
+      "articles": 32,
+      "efYd": "1979-10-20",
+      "fetched": "2026-10-06",
+      "related": [
+        "16919"
+      ],
+      "sha256": "eb74b49a25406c34",
+      "source": "https://www.law.go.kr/LSW/trtyInfoP.do?mode=4&trtySeq=1711&chrClsCd=010202",
+      "trtySeq": "1711",
+      "via": "api-trty"
+    }
+  }
+}

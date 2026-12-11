@@ -1,0 +1,23 @@
+name: 테스트 (규칙 ↔ 법령 대조)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: 테스트
+        env:
+          PYTHONUTF8: "1"
+        run: python -m unittest discover tests

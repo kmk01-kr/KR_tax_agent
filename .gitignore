@@ -1,0 +1,66 @@
+# ─────────────────────────────────────────────────────────────
+# 세무 에이전트 .gitignore
+# 개인 세무 데이터(민감정보)는 기본적으로 Git에 올리지 않습니다.
+# 여러 컴퓨터에서 실제 데이터까지 동기화하려면 아래 data/ 규칙을
+# 조정하고, 반드시 GitHub 저장소가 "Private"인지 확인하세요.
+# ─────────────────────────────────────────────────────────────
+
+# 실제 세무 데이터 (영수증, 거래내역, 신고서 초안 등) - 민감정보
+# 파일 내용은 Git에서 제외하되, 폴더 구조(.gitkeep)와 안내(README)는 유지합니다.
+data/**
+!data/**/
+!data/README.md
+!data/**/.gitkeep
+
+# 생성된 산출물 / 임시 파일
+output/**
+!output/.gitkeep
+*.tmp
+*.log
+
+# 엑셀/한글/PDF 등 원본 증빙 (실수로 커밋 방지)
+*.xlsx
+*.xls
+*.hwp
+*.hwpx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+# 단, 템플릿/참고자료 폴더의 파일은 예외로 허용
+!templates/**
+!reference/**
+
+# OS / 편집기
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python (별도 프로그램 연계 시)
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+
+# Node (필요시)
+node_modules/
+
+# 국세청 세법집행기준 원본 PDF (크기가 커서 제외 — tools/taxlaw.py exec-standards 로 다시 받음)
+reference/nts/집행기준/raw/
+
+# 국세청 발간 책자 원본 PDF (reference/nts/책자/README.md 의 출처에서 다시 받음)
+reference/nts/책자/raw/
+
+# 경비율 고시 원본 PDF (law.go.kr 행정규칙 첨부파일에서 다시 받음 — reference/expense-rates/<연도>/README 참고)
+reference/expense-rates/*/raw/*.pdf
+
+
+
+# README에 넣는 사무소 화면 그림 (가상 예시 화면)
+!docs/office.png
+!docs/office.gif

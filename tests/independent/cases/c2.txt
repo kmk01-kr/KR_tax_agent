@@ -1,0 +1,20 @@
+# 인적공제
+income --year 2025 --revenue 30000000 --method 장부 --single-parent || 추가공제,기본공제 !w
+income --year 2025 --revenue 30000000 --method 장부 --woman || 추가공제
+income --year 2025 --revenue 30000001 --method 장부 --woman || 추가공제
+income --year 2025 --revenue 50000000 --method 장부 --dependent 직계존속:75 --elderly 1 --disabled 1 || 기본공제,추가공제
+income --year 2025 --revenue 50000000 --method 장부 --dependent 직계비속:21 --dependent 직계비속:20 --dependent 직계존속:59 --dependent 직계존속:60 --dependent 형제자매:21 --dependent 형제자매:60 --dependent 배우자:30:1000001 --dependent 위탁아동:25 || 기본공제,추가공제
+income --year 2025 --revenue 50000000 --method 장부 --dependent 배우자:30:급여=5000000 --dependent 직계비속:10:급여=5000001 --dependent 직계존속:70:400000:급여=3000000 || 기본공제,추가공제
+# 표준세액공제
+income --year 2025 --revenue 30000000 --method 장부 --salary 30000000 --deductions 2000000 || 표준 !w
+income --year 2025 --revenue 30000000 --method 단순경비율 --code 940909 --diligent --new-business || 표준
+# 자녀
+income --year 2023 --revenue 80000000 --method 장부 --children 1 || 자녀
+income --year 2023 --revenue 80000000 --method 장부 --children 2 || 자녀
+income --year 2023 --revenue 80000000 --method 장부 --children 3 || 자녀
+income --year 2024 --revenue 80000000 --method 장부 --children 2 || 자녀
+income --year 2024 --revenue 80000000 --method 장부 --children 3 || 자녀
+income --year 2025 --revenue 80000000 --method 장부 --children 1 || 자녀
+income --year 2025 --revenue 80000000 --method 장부 --children 4 --birth 1 --birth 2 --birth 3 --birth 4 || 자녀
+income --year 2026 --revenue 80000000 --method 장부 --dependent 직계비속:8 --dependent 직계비속:9 --children 2 || 자녀 !w
+income --year 2027 --revenue 80000000 --method 장부 --dependent 직계비속:9 --dependent 직계비속:10 || 자녀 !w

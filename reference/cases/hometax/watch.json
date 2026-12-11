@@ -1,0 +1,101 @@
+{
+  "설명": "법령처럼 시행판이 없는 국세청 안내 근거의 변경 감시 (tools/watch_pages.py). sha256 은 start~end 사이 본문 글자(태그 제거)의 해시. FAQ 는 질문별 답변을 합친 글자.",
+  "pages": [
+    {
+      "id": "nts-1인미디어-세무안내",
+      "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2480&cntntsId=7802",
+      "start": "사업자 등록 의무",
+      "end": "콘텐츠 만족도",
+      "cited_in": [
+        "reference/cases/hometax/1인미디어창작자_국세청안내.md",
+        "reference/cases/topics/인적용역면세.md"
+      ],
+      "sha256": "b7c632af20f2be45a07932f8baa35b36eeb64cf08b08bd6fdbb4cba67022172c",
+      "checked": "2026-11-30",
+      "chars": 9655
+    },
+    {
+      "id": "nts-1인미디어-FAQ-사업자등록",
+      "kind": "faq",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttList.do?mi=15595&bbsId=30632",
+      "cited_in": [
+        "reference/cases/hometax/1인미디어창작자_국세청안내.md",
+        ".claude/skills/startup-setup/SKILL.md"
+      ],
+      "sha256": "f0a1055cb14c235df5fbe2bb70f2cb0eb13278517317439eda2130c5c851140b",
+      "checked": "2026-11-30",
+      "chars": 1045
+    },
+    {
+      "id": "nts-1인미디어-FAQ-부가가치세",
+      "kind": "faq",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttList.do?mi=15596&bbsId=30633",
+      "cited_in": [
+        "reference/cases/hometax/1인미디어창작자_국세청안내.md"
+      ],
+      "sha256": "ed325038b04698a9d3ee2889c60c872cf9f3a7c45847107971f3b456784adc58",
+      "checked": "2026-11-30",
+      "chars": 1001
+    },
+    {
+      "id": "call-부가세-전자신고세액공제",
+      "url": "https://call.nts.go.kr/call/qna/selectQnaInfo.do?mi=1329&ctgId=CTG11943",
+      "start": "class=\"dep03_btn\">전자신고 관련 세액공제",
+      "end": "class=\"dep03_btn\">신용카드",
+      "cited_in": [
+        "reference/cases/hometax/전자신고세액공제_기한후신고.md"
+      ],
+      "sha256": "d0fdfdbf510a754bec1f2fac44408a71ba0b9e27ced1ca9f9fb392144cab2ec9",
+      "checked": "2026-11-30",
+      "chars": 504
+    },
+    {
+      "id": "call-부가세-기한후신고-전자신고",
+      "url": "https://call.nts.go.kr/call/qna/selectQnaInfo.do?mi=1329&ctgId=CTG11943",
+      "start": "class=\"dep03_btn\">기한후신고의 전자신고 가능여부",
+      "end": "class=\"dep03_btn\">과세표준 금액",
+      "cited_in": [
+        "reference/cases/hometax/전자신고세액공제_기한후신고.md"
+      ],
+      "sha256": "43b2256887bbe19c855f8fed7364db33d1adfce7ab50447709a307f4ece434cd",
+      "checked": "2026-11-30",
+      "chars": 137
+    },
+    {
+      "id": "call-종소세-기한후-감면·전자공제",
+      "url": "https://call.nts.go.kr/call/qna/selectHomeQnaInfo.do?mi=3555&ctgId=CTG11979",
+      "start": "class=\"dep03_btn\">세액을 감면 받으려는",
+      "end": "class=\"dep03_btn\">산출세액보다",
+      "cited_in": [
+        "reference/cases/hometax/전자신고세액공제_기한후신고.md"
+      ],
+      "sha256": "00cd0a01544584d1096166eb203fb915bb8fa1ea1440a13c25fbdbe82587e8bc",
+      "checked": "2026-11-30",
+      "chars": 626
+    },
+    {
+      "id": "강서세무서-양도세-전자신고공제",
+      "url": "https://s.nts.go.kr/gangseo/na/ntt/selectNttInfo.do?nttSn=1294893&mi=5512",
+      "start": "양도소득세 전자신고 세액공제 제도 안내",
+      "end": "첨부파일",
+      "cited_in": [
+        "reference/cases/hometax/전자신고세액공제_기한후신고.md"
+      ],
+      "sha256": "4d35042b97b29e6c27d16800de12042132ecd1b05fd570f8d568500198cb4cae",
+      "checked": "2026-11-30",
+      "chars": 270
+    },
+    {
+      "id": "hometax-상담-전자신고세액공제",
+      "url": "https://teer.hometax.go.kr/home.do?url=pub%2FgetReq_view&mode=getReq_view&reqId=AzODU%3DMTAyOD",
+      "start": "고객님께서 문의하신 내용은",
+      "end": "변환제출방식으로",
+      "cited_in": [
+        "reference/cases/hometax/전자신고세액공제_기한후신고.md"
+      ],
+      "sha256": "7b763253c4930bfe629a1fce093a820d20b163e5d06ac9a913eb95ad1e82d273",
+      "checked": "2026-11-30",
+      "chars": 181
+    }
+  ]
+}

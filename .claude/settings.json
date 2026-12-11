@@ -1,0 +1,53 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python tools/calc.py:*)",
+      "Bash(python tools/report.py:*)",
+      "Bash(python tools/deadlines.py:*)",
+      "Bash(python tools/law.py:*)",
+      "Bash(python tools/industry.py:*)",
+      "Bash(python tools/relief_industry.py:*)",
+      "Bash(python tools/taxlaw.py:*)",
+      "Bash(python tools/search_cases.py:*)",
+      "Bash(python tools/profile.py:*)",
+      "Bash(python tools/office.py:*)",
+      "Bash(python tools/doctor.py:*)",
+      "Bash(py tools/calc.py:*)",
+      "Bash(py tools/report.py:*)",
+      "Bash(py tools/deadlines.py:*)",
+      "Bash(py tools/law.py:*)",
+      "Bash(py tools/industry.py:*)",
+      "Bash(py tools/relief_industry.py:*)",
+      "Bash(py tools/taxlaw.py:*)",
+      "Bash(py tools/search_cases.py:*)",
+      "Bash(py tools/profile.py:*)",
+      "Bash(py tools/office.py:*)",
+      "Bash(py tools/doctor.py:*)",
+      "Bash(python3 tools/calc.py:*)",
+      "Bash(python3 tools/report.py:*)",
+      "Bash(python3 tools/deadlines.py:*)",
+      "Bash(python3 tools/law.py:*)",
+      "Bash(python3 tools/industry.py:*)",
+      "Bash(python3 tools/relief_industry.py:*)",
+      "Bash(python3 tools/taxlaw.py:*)",
+      "Bash(python3 tools/search_cases.py:*)",
+      "Bash(python3 tools/profile.py:*)",
+      "Bash(python3 tools/office.py:*)",
+      "Bash(python3 tools/doctor.py:*)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "[ -n \"$CLAUDE_CODE_REMOTE\" ] && exit 0; f=\"$CLAUDE_PROJECT_DIR/tools/office.py\"; (python \"$f\" --ensure || py \"$f\" --ensure || python3 \"$f\" --ensure) 2>/dev/null; exit 0",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

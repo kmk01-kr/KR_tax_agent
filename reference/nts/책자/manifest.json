@@ -1,0 +1,109 @@
+{
+  "부가가치세_신고안내매뉴얼_2025-2기확정": {
+    "제목": "2025.2기 확정 부가가치세 신고안내 매뉴얼",
+    "발행": "국세청",
+    "게시일": "2026-01-26",
+    "게시판": "국세청 > 국세신고안내 > 부가가치세 > 참고자료실 (https://www.nts.go.kr/nts/na/ntt/selectNttList.do?mi=2409&bbsId=30008)",
+    "원본": "https://www.nts.go.kr/comm/nttFileDownload.do?fileKey=e942df95ea2f51705ab9917866defbf5",
+    "적용": "2025년 2기(2025-07-01~12-31) 확정신고 (2026-01-26 기한)",
+    "pdfSha256": "ffd0e66971638ae5b9082cb04c6adfb0723b2d46d667779479a7cc12d3a57d06",
+    "pages": 158,
+    "textlessPages": [
+      2,
+      4,
+      54,
+      110,
+      158
+    ],
+    "converted": "2026-09-28",
+    "file": "부가가치세_신고안내매뉴얼_2025-2기확정.md"
+  },
+  "개정세법해설_2025": {
+    "제목": "2025년 개정세법 해설",
+    "발행": "국세청",
+    "게시일": "2025-04-14",
+    "게시판": "국세청 > 통합자료실 > 국세청 발간책자 > 개정세법해설 (https://www.nts.go.kr/nts/na/ntt/selectNttList.do?mi=7133&bbsId=1083)",
+    "원본": "https://www.nts.go.kr/comm/nttFileDownload.do?fileKey=f68d3da9c1693e8caf15422d2d202f46",
+    "적용": "2024년 12월 개정 세법 (대부분 2025-01-01 시행) — 시행일·적용례는 각 항목과 부칙으로 확인",
+    "pdfSha256": "642f532c06596720e3646ec88747ac46ec7e8c56198a38e80dc8bbedd81db111",
+    "pages": 430,
+    "textlessPages": [
+      1,
+      4,
+      8,
+      32,
+      154,
+      160,
+      270,
+      384,
+      430
+    ],
+    "converted": "2026-09-28",
+    "file": "개정세법해설_2025.md"
+  },
+  "개정세법해설_2026": {
+    "제목": "2026년 개정세법 해설",
+    "발행": "국세청",
+    "게시일": "2026-04-15",
+    "게시판": "국세청 > 통합자료실 > 국세청 발간책자 > 개정세법해설 (https://www.nts.go.kr/nts/na/ntt/selectNttList.do?mi=7133&bbsId=1083)",
+    "원본": "https://www.nts.go.kr/comm/nttFileDownload.do?fileKey=617843548eff58cc011fa6db00da4cf8",
+    "적용": "2025년 12월 개정 세법 (대부분 2026-01-01 시행) — 시행일·적용례는 각 항목과 부칙으로 확인",
+    "pdfSha256": "a81094afbf1edee1c9289bc134e67c78f5e411bcd558984e8e2bbef0b2ddef5f",
+    "pages": 384,
+    "textlessPages": [
+      1,
+      2,
+      6,
+      22,
+      50,
+      64,
+      112,
+      196,
+      208,
+      342,
+      364,
+      384
+    ],
+    "converted": "2026-09-28",
+    "file": "개정세법해설_2026.md"
+  },
+  "세금절약가이드1_2026": {
+    "제목": "2026 세금절약 가이드 I",
+    "발행": "국세청",
+    "게시일": "2026-05-14",
+    "게시판": "국세청 > 통합자료실 > 국세청 발간책자 > 세금안내 책자 (https://www.nts.go.kr/nts/na/ntt/selectNttList.do?mi=40298&bbsId=50696)",
+    "원본": "https://www.nts.go.kr/comm/nttFileDownload.do?fileKey=f4cada5a8ee3e39252a6c9a35acc61a0",
+    "적용": "2025년 귀속 (2026년 신고) — 계산 사례 → tests/test_nts_examples.py",
+    "pdfSha256": "39aab097efa12d92ab0a31a2b13684ee682e5ab73d8d53ddf6fc3c72616f9566",
+    "pages": 161,
+    "textlessPages": [],
+    "converted": "2026-12-02",
+    "file": "세금절약가이드1_2026.md"
+  },
+  "세금절약가이드1_2025": {
+    "제목": "2025 세금절약 가이드 I",
+    "발행": "국세청",
+    "게시일": "2025-05-01",
+    "게시판": "국세청 > 통합자료실 > 국세청 발간책자 > 세금안내 책자 (https://www.nts.go.kr/nts/na/ntt/selectNttList.do?mi=40298&bbsId=50696)",
+    "원본": "https://www.nts.go.kr/comm/nttFileDownload.do?fileKey=faf5fa55e1c647f2d3c64bb6705ccf52",
+    "적용": "2024년 귀속 (2025년 신고) — 계산 사례 대조",
+    "pdfSha256": "4f48d236bd9d0e996a3696a4cd0e6471da48d1684f39c21a81128c67521cbfac",
+    "pages": 169,
+    "textlessPages": [],
+    "converted": "2026-12-02",
+    "file": "세금절약가이드1_2025.md"
+  },
+  "세금절약가이드1_2024": {
+    "제목": "2024 세금절약 가이드 I",
+    "발행": "국세청",
+    "게시일": "2024-05-07",
+    "게시판": "국세청 > 통합자료실 > 국세청 발간책자 > 세금안내 책자 (https://www.nts.go.kr/nts/na/ntt/selectNttList.do?mi=40298&bbsId=50696)",
+    "원본": "https://www.nts.go.kr/comm/nttFileDownload.do?fileKey=59adcfd9deaf10a2dd55ff65672c53b9",
+    "적용": "2023년 귀속 (2024년 신고) — 계산 사례 대조",
+    "pdfSha256": "b49f13b5b89e433797c524eb0dd2a8959f1ac413db46cfa75bb2d43d679f7d30",
+    "pages": 163,
+    "textlessPages": [],
+    "converted": "2026-12-02",
+    "file": "세금절약가이드1_2024.md"
+  }
+}

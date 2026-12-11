@@ -1,0 +1,13 @@
+# 결손금·이월결손금
+income --year 2025 --revenue 10000000 --method 장부 --expenses 20000000 --other-income 20000000 || 종합소득금액,결손
+income --year 2025 --revenue 10000000 --method 장부 --expenses 20000000 --pension-income 30000000 || 종합소득금액,연금
+income --year 2025 --revenue 10000000 --method 장부 --expenses 20000000 --other-business-income 30000000 || 소득금액,사업소득금액
+income --year 2025 --revenue 10000000 --method 장부 --loss-carryforward 30000000 --salary 20000000 --pension-income 20000000 || 이월,종합소득
+# 노란우산
+income --year 2025 --revenue 1000000 --method 장부 --salary 50000000 --yellow-umbrella 5000000 || 노란
+income --year 2025 --revenue 40000000 --method 장부 --yellow-umbrella 9000000 || 노란
+income --year 2025 --revenue 40000001 --method 장부 --yellow-umbrella 9000000 || 노란
+income --year 2025 --revenue 60000001 --method 장부 --yellow-umbrella 9000000 || 노란
+income --year 2025 --revenue 100000001 --method 장부 --yellow-umbrella 9000000 || 노란
+income --year 2024 --revenue 40000001 --method 장부 --yellow-umbrella 9000000 || 노란
+income --year 2025 --revenue 20000000 --method 장부 --other-business-income 30000000 --yellow-umbrella 6000000 || 노란

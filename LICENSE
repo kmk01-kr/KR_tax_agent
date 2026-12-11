@@ -1,0 +1,33 @@
+MIT License
+
+Copyright (c) 2026 tax-agent contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+적용 범위 (Scope)
+
+이 라이선스는 이 저장소의 프로그램 코드(tools/, tests/), 계산 규칙
+(reference/rules/), 스킬과 지침 문서(.claude/, CLAUDE.md), 저장소 작성자가 쓴
+안내 문서에만 적용됩니다.
+
+reference/ 아래의 법령·고시·조약·판례·심판례와 국세청 자료(기본통칙, 세법집행기준,
+세법해석례, 발간 책자, 경비율 고시, 업종코드 연계표)는 대한민국 정부 기관의
+자료이며 이 라이선스의 대상이 아닙니다. 출처와 이용 근거는 NOTICE.md 를 보세요.

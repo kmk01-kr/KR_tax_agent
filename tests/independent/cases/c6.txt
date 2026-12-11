@@ -1,0 +1,20 @@
+vehicle --year 2025 --cost 60000000 --start 2025-01-01 --other-costs 5000000 || 감가,업무,필요경비,한도
+vehicle --year 2025 --cost 60000000 --start 2025-07-15 --other-costs 5000000 || 감가,업무,필요경비,한도
+vehicle --year 2025 --rent 24000000 --rent-type 렌트 --start 2024-03-01 --other-costs 3000000 || 감가,업무,필요경비,한도
+vehicle --year 2025 --rent 24000000 --rent-type 리스 --lease-insurance-tax 2000000 --start 2024-03-01 --other-costs 3000000 --business-ratio 0.8 || 감가,업무,필요경비,한도
+vehicle --year 2025 --cost 60000000 --start 2025-01-01 --other-costs 5000000 --insurance 없음 --car-index 2 || 업무사용금액,필요경비
+vehicle --year 2026 --cost 60000000 --start 2025-01-01 --other-costs 5000000 --insurance 없음 --car-index 2 || 업무사용금액,필요경비
+vehicle --year 2025 --cost 60000000 --start 2025-01-01 --other-costs 5000000 --insurance 없음 --car-index 2 --excluded-business || 업무사용금액,필요경비
+vehicle --year 2023 --cost 60000000 --start 2023-01-01 --other-costs 5000000 --insurance 없음 --car-index 2 || 업무사용금액,필요경비
+vehicle --year 2023 --cost 60000000 --start 2023-01-01 --other-costs 5000000 --insurance 없음 --car-index 2 --excluded-business || 업무사용금액,필요경비
+vehicle --year 2025 --cost 60000000 --start 2025-01-01 --other-costs 5000000 --insurance 일부 --insured-days 200 --required-days 365 --car-index 2 --filed 2026-05-20 || 업무사용금액,필요경비
+vehicle --year 2025 --cost 60000000 --start 2025-01-01 --other-costs 5000000 --insurance 일부 --insured-days 200 --required-days 365 --car-index 2 --filed 2026-02-20 || 업무사용금액,필요경비
+vehicle --year 2026 --cost 30000000 --start 2025-01-01 --other-costs 2000000 --carryover 5000000 || 감가,이월,필요경비
+vehicle --year 2030 --cost 60000000 --start 2025-07-01 --other-costs 1000000 || 감가,필요경비
+depreciation --year 2025 --cost 1000000 --start 2025-12-20 || 즉시,상각범위
+depreciation --year 2025 --cost 1000001 --start 2025-12-20 || 즉시,상각범위
+depreciation --year 2027 --cost 10000000 --start 2025-07-01 --method 정액법 || 상각범위
+depreciation --year 2030 --cost 10000000 --start 2025-07-01 --method 정액법 || 상각범위
+depreciation --year 2030 --cost 10000000 --start 2025-07-01 || 상각범위
+depreciation --year 2023 --cost 10000000 --start 2023-07-01 --asset 금형 || 내용연수
+depreciation --year 2025 --cost 3000000 --start 2025-03-01 --asset 노트북 || 즉시,상각

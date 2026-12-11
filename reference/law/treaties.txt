@@ -1,0 +1,4 @@
+# 수집 대상 조세조약 (python tools/fetch_treaty.py). 한 줄: 표시명 | 조약일련번호 [| 정정·개정본 일련번호 …]
+# 일련번호 찾기: python tools/fetch_treaty.py search "소득에 관한 조세"
+# 해외주식 배당·이자 제한세율, 거주자 판정
+한·미 조세조약 | 1711 | 16919

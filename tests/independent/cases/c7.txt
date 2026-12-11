@@ -1,0 +1,9 @@
+income --year 2025 --revenue 60000000 --method 단순경비율 --code 940909 --prev-revenue 47999999 || 가산세,산출
+income --year 2025 --revenue 60000000 --method 단순경비율 --code 940909 --prev-revenue 48000000 || 가산세,산출
+income --year 2025 --revenue 60000000 --method 단순경비율 --code 940909 --prev-revenue 48000000 --salary 30000000 || 가산세,산출,종합소득금액
+income --year 2025 --revenue 100000000 --method 장부 --expenses 40000000 --foreign-income 50000000 --foreign-tax 9000000 || 외국,산출
+income --year 2025 --revenue 100000000 --method 장부 --expenses 40000000 --foreign-income 50000000 --foreign-tax 9000000 --loss-carryforward 20000000 || 외국,산출,이월
+income --year 2025 --revenue 100000000 --method 장부 --expenses 40000000 --foreign-income 50000000 --foreign-tax 9000000 --salary 40000000 || 외국,산출,종합
+income --year 2025 --revenue 30000000 --method 장부 --salary 30000000 --hometown-donation 300000 || 고향,표준
+income --year 2025 --revenue 0 --method 장부 --salary 30000000 --hometown-donation 300000 || 고향
+income --year 2025 --revenue 30000000 --method 장부 --expenses 40000000 --salary 30000000 --yellow-umbrella 3000000 || 노란,결손,종합
